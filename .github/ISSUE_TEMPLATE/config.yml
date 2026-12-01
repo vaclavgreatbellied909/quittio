@@ -1,8 +1,0 @@
-blank_issues_enabled: false
-contact_links:
-  - name: Report a security vulnerability
-    url: https://github.com/Quittio/quittio/security/advisories/new
-    about: Please report vulnerabilities privately, as described in SECURITY.md.
-  - name: Documentation
-    url: https://quittio.dev/docs
-    about: Guides, configuration and troubleshooting.
